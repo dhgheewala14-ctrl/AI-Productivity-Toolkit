@@ -33,13 +33,19 @@ Observation:
 The prompt followed the requested output structure
 and preserved the important ideas.
 
-3. Email Generator Test
+## Email Generator Testing
 
-Prompt: "prompts/email_generator.txt"
+Prompt: prompts/email_generator.txt
 
-Objective: Generate a professional email using the supplied recipient, purpose and tone.
+Test Result:
+- Subject included: Pass
+- Professional greeting: Pass
+- Main request included: Pass
+- Polite tone: Pass
+- Appropriate closing: Pass
+- No invented details: Pass
 
-Status: Pending testing.
+Status: Pass
 
 4. Resume Assistant Test
 

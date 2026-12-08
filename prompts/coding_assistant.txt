@@ -33,7 +33,9 @@ Programming Language: Python
 
 Code:
 numbers = [10, 20, 30]
-print(numbers[5])
+
+for number in numbers:
+    print(number)
 
 Error Message:
 IndexError: list index out of range

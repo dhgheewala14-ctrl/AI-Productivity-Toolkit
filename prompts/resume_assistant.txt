@@ -29,7 +29,20 @@ OUTPUT FORMAT:
 5. Final Recommendations:
 
 USER INPUT:
-{{resume_content}}
+
+Name: Dhruv
+
+Education: BCA Student
+
+Technical Skills:
+Java, Python, SQL, Android Studio
+
+Project:
+Created a college event management
+application using Android Studio.
+
+Experience:
+Fresher
 
 TARGET JOB ROLE:
-{{job_role}}
+Junior Android Developer

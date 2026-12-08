@@ -32,5 +32,11 @@ OUTPUT FORMAT:
 8. Sources to Verify:
 
 USER INPUT:
-Topic: {{research_topic}}
-Research Requirements: {{requirements}}
+
+Topic: Applications of Generative AI in Education
+
+Research Requirements:
+Explain five applications.
+Discuss advantages and disadvantages.
+Give real-life examples.
+Identify information requiring verification.

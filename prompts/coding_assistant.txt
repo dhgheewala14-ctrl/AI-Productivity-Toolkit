@@ -29,7 +29,14 @@ OUTPUT FORMAT:
 5. Suggestions for Improvement:
 
 USER INPUT:
-Programming Language: {{language}}
-Code: {{code}}
-Error Message: {{error_message}}
-Expected Result: {{expected_result}}
+Programming Language: Python
+
+Code:
+numbers = [10, 20, 30]
+print(numbers[5])
+
+Error Message:
+IndexError: list index out of range
+
+Expected Result:
+Print all three numbers without errors.

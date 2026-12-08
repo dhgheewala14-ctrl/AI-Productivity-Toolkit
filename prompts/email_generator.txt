@@ -26,7 +26,7 @@ Main Message:
 Closing:
 
 USER INPUT:
-Purpose: {{purpose}}
-Recipient: {{recipient}}
-Tone: {{tone}}
-Additional Details: {{details}}
+Purpose: Request internship completion certificate
+Recipient: Internship Coordinator
+Tone: Professional and polite
+Additional Details: I have completed my internship tasks and would like to request my completion certificate.

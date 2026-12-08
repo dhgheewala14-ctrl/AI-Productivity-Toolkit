@@ -1,1 +1,72 @@
+Prompt Testing Report
 
+Codomax Generative AI Internship – Module 02
+
+Project: AI Productivity Toolkit
+Topic: Prompt Engineering & AI Productivity
+
+1. Objective
+
+The objective is to test reusable prompt templates and evaluate their clarity, output quality, accuracy and instruction-following ability.
+
+2. Summarizer Prompt Test
+
+Prompt: prompts/summarizer.txt
+
+Test Input:
+Artificial Intelligence applications in education,
+business and software development.
+
+Actual Output:
+A title, four main points and a seven-sentence summary.
+
+Evaluation:
+- Correct title: Pass
+- Main points included: Pass
+- Summary has 5–8 sentences: Pass
+- Original meaning preserved: Pass
+- Invented information observed: None
+
+Status: Pass
+
+Observation:
+The prompt followed the requested output structure
+and preserved the important ideas.
+
+3. Email Generator Test
+
+Prompt: "prompts/email_generator.txt"
+
+Objective: Generate a professional email using the supplied recipient, purpose and tone.
+
+Status: Pending testing.
+
+4. Resume Assistant Test
+
+Prompt: "prompts/resume_assistant.txt"
+
+Objective: Improve resume language without inventing qualifications or experience.
+
+Status: Pending testing.
+
+5. Coding Assistant Test
+
+Prompt: "prompts/coding_assistant.txt"
+
+Objective: Identify programming errors and suggest corrected code with explanations.
+
+Status: Pending testing.
+
+6. Research Assistant Test
+
+Prompt: "prompts/research_assistant.txt"
+
+Objective: Organize research information and identify facts requiring verification.
+
+Status: Pending testing.
+
+7. Conclusion
+
+The five prompt templates will be evaluated using practical test cases. Improvements will be made based on the actual outputs and observations.
+
+Final evaluation will be completed after all tests have been performed.
